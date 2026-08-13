@@ -33,7 +33,7 @@ app.use(function(req, res, next) {
   res.status(404).type('text').send('Not Found');
 });
 
-const portNum = process.env.PORT || 3000;
+const portNum = process.env.PORT || 3003;
 const server = app.listen(portNum, () => {
   console.log(`Listening on port ${portNum}`);
 });
